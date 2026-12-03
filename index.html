@@ -468,7 +468,7 @@ const film=(m,seed)=>{m.onBeforeCompile=s=>{s.uniforms.uSeed={value:seed};
 const tints=[0xffffff,0xffe7f2,0xfff7c2,0xdcffe6];
 const mats=tints.map((c,i)=>film(new THREE.MeshPhysicalMaterial({color:0x000000,specularColor:c,metalness:0,roughness:.03,ior:1.33,iridescence:1,iridescenceIOR:1.33,iridescenceThicknessRange:[180,900],envMapIntensity:1.6,transparent:true,depthWrite:false,side:THREE.DoubleSide}),i*.25));
 const geo=new THREE.SphereGeometry(1,48,32);
-const N=small?7:12,B=[];
+const N=small?4:6,B=[];
 let W=innerWidth,H=innerHeight;
 const hw=()=>Math.tan(THREE.MathUtils.degToRad(cam.fov/2))*cam.position.z;
 const size=()=>{W=innerWidth;H=innerHeight;r.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix()};
